@@ -1,0 +1,21 @@
+﻿section_id,x_m,y_m,length_m,corridor,data_status
+RS-001,1000,1000,500,Synthetic test corridor,SYNTHETIC
+RS-002,1500,1025,500,Synthetic test corridor,SYNTHETIC
+RS-003,2000,1048,500,Synthetic test corridor,SYNTHETIC
+RS-004,2500,1068,500,Synthetic test corridor,SYNTHETIC
+RS-005,3000,1084,500,Synthetic test corridor,SYNTHETIC
+RS-006,3500,1095,500,Synthetic test corridor,SYNTHETIC
+RS-007,4000,1100,500,Synthetic test corridor,SYNTHETIC
+RS-008,4500,1098,500,Synthetic test corridor,SYNTHETIC
+RS-009,5000,1091,500,Synthetic test corridor,SYNTHETIC
+RS-010,5500,1078,500,Synthetic test corridor,SYNTHETIC
+RS-011,6000,1060,500,Synthetic test corridor,SYNTHETIC
+RS-012,6500,1038,500,Synthetic test corridor,SYNTHETIC
+RS-013,7000,1014,500,Synthetic test corridor,SYNTHETIC
+RS-014,7500,989,500,Synthetic test corridor,SYNTHETIC
+RS-015,8000,965,500,Synthetic test corridor,SYNTHETIC
+RS-016,8500,943,500,Synthetic test corridor,SYNTHETIC
+RS-017,9000,924,500,Synthetic test corridor,SYNTHETIC
+RS-018,9500,911,500,Synthetic test corridor,SYNTHETIC
+RS-019,10000,902,500,Synthetic test corridor,SYNTHETIC
+RS-020,10500,900,500,Synthetic test corridor,SYNTHETIC
